@@ -103,7 +103,7 @@ export default function Home() {
           </div>
         </div>
       </section>
-      <section className="py-20 bg-black/10">
+      <section id="services" className="py-20 bg-black/10">
         <div className="container mx-auto px-4">
           <div className="text-center mb-12">
             <h2 className="text-4xl font-bold tracking-tight">Our Offerings</h2>
