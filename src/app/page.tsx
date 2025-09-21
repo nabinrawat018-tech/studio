@@ -1,4 +1,24 @@
 import Link from 'next/link';
+import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
+import { Code, Bot, Smartphone } from 'lucide-react';
+
+const services = [
+  {
+    icon: Code,
+    title: 'Web Development',
+    description: 'We build modern, responsive, and high-performance websites tailored to your needs.',
+  },
+  {
+    icon: Smartphone,
+    title: 'App Development',
+    description: 'Creating intuitive and powerful mobile applications for both Android and iOS platforms.',
+  },
+  {
+    icon: Bot,
+    title: 'AI Integration',
+    description: 'Integrate cutting-edge AI solutions into your business to automate tasks and gain insights.',
+  },
+];
 
 export default function Home() {
   return (
@@ -41,6 +61,31 @@ export default function Home() {
                 </span>
               </button>
             </Link>
+          </div>
+        </div>
+      </section>
+      <section className="py-20 bg-black/10">
+        <div className="container mx-auto px-4">
+          <div className="text-center mb-12">
+            <h2 className="text-4xl font-bold tracking-tight">Our Services</h2>
+            <p className="mt-4 text-lg text-foreground/80">
+              We offer a range of services to help you with your IT needs.
+            </p>
+          </div>
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+            {services.map((service, index) => (
+              <Card key={index} className="bg-black/20 border-white/10 backdrop-blur-lg transform transition-transform duration-300 hover:scale-105 hover:shadow-2xl hover:shadow-primary/20">
+                <CardHeader className="flex flex-col items-center text-center">
+                  <div className="p-4 bg-gradient-to-br from-primary to-accent rounded-full mb-4">
+                    <service.icon className="h-8 w-8 text-primary-foreground" />
+                  </div>
+                  <CardTitle className="text-2xl font-bold">{service.title}</CardTitle>
+                </CardHeader>
+                <CardContent className="text-center text-foreground/80">
+                  <p>{service.description}</p>
+                </CardContent>
+              </Card>
+            ))}
           </div>
         </div>
       </section>
