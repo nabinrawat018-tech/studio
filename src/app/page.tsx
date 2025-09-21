@@ -42,19 +42,19 @@ const contactInfo = [
   {
     icon: Mail,
     label: 'Email',
-    value: 'info@itnoteshub.com',
-    href: 'mailto:info@itnoteshub.com',
+    value: 'nabinrawat018@gmail.com',
+    href: 'mailto:nabinrawat018@gmail.com',
   },
   {
     icon: Phone,
     label: 'Phone',
-    value: '+977-9800000000',
-    href: 'tel:+9779800000000',
+    value: '+977-9703888510',
+    href: 'tel:+9779703888510',
   },
   {
     icon: MapPin,
     label: 'Address',
-    value: 'Kathmandu, Nepal',
+    value: 'Kailali Nepal',
     href: '#',
   },
 ];

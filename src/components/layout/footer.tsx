@@ -50,7 +50,7 @@ export default function Footer() {
                 </div>
             </div>
             <div className="mt-12 border-t border-border pt-8 text-center text-muted-foreground">
-                <p>© 2025 Nabin Rawat. All rights reserved.</p>
+                <p>© 2024 Nabin Rawat. All rights reserved.</p>
             </div>
         </div>
     </footer>
