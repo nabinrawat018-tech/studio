@@ -1,22 +1,22 @@
 import Link from 'next/link';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
-import { Code, Bot, Smartphone } from 'lucide-react';
+import { FileText, HelpCircle, Users } from 'lucide-react';
 
 const services = [
   {
-    icon: Code,
-    title: 'Web Development',
-    description: 'We build modern, responsive, and high-performance websites tailored to your needs.',
+    icon: FileText,
+    title: 'Comprehensive Notes',
+    description: 'Access detailed and easy-to-understand notes for all B.Sc. CSIT subjects and semesters.',
   },
   {
-    icon: Smartphone,
-    title: 'App Development',
-    description: 'Creating intuitive and powerful mobile applications for both Android and iOS platforms.',
+    icon: HelpCircle,
+    title: 'Past Questions',
+    description: 'Practice with a vast collection of past exam questions to be well-prepared for your exams.',
   },
   {
-    icon: Bot,
-    title: 'AI Integration',
-    description: 'Integrate cutting-edge AI solutions into your business to automate tasks and gain insights.',
+    icon: Users,
+    title: 'Community Support',
+    description: 'Join our community forum to ask questions, share knowledge, and collaborate with fellow students.',
   },
 ];
 
@@ -67,9 +67,9 @@ export default function Home() {
       <section className="py-20 bg-black/10">
         <div className="container mx-auto px-4">
           <div className="text-center mb-12">
-            <h2 className="text-4xl font-bold tracking-tight">Our Services</h2>
+            <h2 className="text-4xl font-bold tracking-tight">Our Offerings</h2>
             <p className="mt-4 text-lg text-foreground/80">
-              We offer a range of services to help you with your IT needs.
+              Everything you need to succeed in your B.Sc. CSIT journey.
             </p>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
