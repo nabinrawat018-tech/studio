@@ -5,7 +5,7 @@ const navLinks = [
   { href: '/', label: 'Home' },
   { href: '/notes', label: 'Notes' },
   { href: '/services', label: 'Services' },
-  { href: '/contact', label: 'Contact' },
+  { href: '/#contact', label: 'Contact' },
 ];
 
 export default function Header() {
