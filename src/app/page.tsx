@@ -1,6 +1,6 @@
 import Link from 'next/link';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
-import { FileText, HelpCircle, Users } from 'lucide-react';
+import { FileText, HelpCircle, Users, BookCopy, FolderKanban, Briefcase } from 'lucide-react';
 
 const services = [
   {
@@ -17,6 +17,21 @@ const services = [
     icon: Users,
     title: 'Community Support',
     description: 'Join our community forum to ask questions, share knowledge, and collaborate with fellow students.',
+  },
+  {
+    icon: BookCopy,
+    title: 'Syllabus & Curriculum',
+    description: 'Get detailed information about the B.Sc. CSIT curriculum and syllabus for all semesters.',
+  },
+  {
+    icon: FolderKanban,
+    title: 'Project Showcases',
+    description: 'Explore project works and reports from seniors and get ideas for your own projects.',
+  },
+  {
+    icon: Briefcase,
+    title: 'Career Resources',
+    description: 'Find information about career paths, job opportunities, and internships for IT students.',
   },
 ];
 
